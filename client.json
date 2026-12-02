@@ -1,5 +1,5 @@
 {
-  "client_id": "https://vinkydev.github.io/magpie-marked-oauth/client.json",
+  "client_id": "https://vinkydev.github.io/static/client.json",
   "client_name": "VinkyDev Magpie for Marked",
   "redirect_uris": [
     "http://localhost:8765/callback"
